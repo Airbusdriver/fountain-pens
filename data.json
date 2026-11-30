@@ -8,7 +8,7 @@
    "cleanEvery": 45,
    "ink": "Pilot Iroshizuku Tsuki-yo",
    "filledAt": "2026-11-26",
-   "lastUsed": "2026-11-27",
+   "lastUsed": "2026-11-30",
    "cleanedAt": ""
   },
   "heritage912": {
@@ -501,7 +501,16 @@
    "date": "2026-11-29",
    "ink": "TAG Stationery Kyo-no-oto Urahairo",
    "note": "영어"
+  },
+  {
+   "id": "lmx2yivt6i42v",
+   "createdAt": "2026-11-30T07:39:07.530Z",
+   "penId": "custom823",
+   "type": "use",
+   "date": "2026-11-30",
+   "ink": "Pilot Iroshizuku Tsuki-yo",
+   "note": ""
   }
  ],
- "updatedAt": "2026-11-29T13:22:47.955Z"
+ "updatedAt": "2026-11-30T07:39:07.530Z"
 }
