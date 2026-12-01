@@ -74,7 +74,7 @@
    "cleanEvery": 30,
    "ink": "Jinhao Black",
    "filledAt": "2026-11-14",
-   "lastUsed": "2026-11-30",
+   "lastUsed": "2026-12-01",
    "cleanedAt": ""
   }
  },
@@ -600,7 +600,16 @@
    "date": "2026-12-01",
    "ink": "Pilot Iroshizuku Momiji",
    "note": ""
+  },
+  {
+   "id": "lmx4gp1fbqjqi",
+   "createdAt": "2026-12-01T08:55:34.007Z",
+   "penId": "pen-mwfuftmd",
+   "type": "use",
+   "date": "2026-12-01",
+   "ink": "Jinhao Black",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-01T08:55:31.430Z"
+ "updatedAt": "2026-12-01T08:55:34.007Z"
 }
