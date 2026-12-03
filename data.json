@@ -8,7 +8,7 @@
    "cleanEvery": 45,
    "ink": "Pilot Iroshizuku Tsuki-yo",
    "filledAt": "2026-11-26",
-   "lastUsed": "2026-12-01",
+   "lastUsed": "2026-12-03",
    "cleanedAt": ""
   },
   "heritage912": {
@@ -674,7 +674,16 @@
    "date": "2026-12-03",
    "ink": "Pilot Iroshizuku Shin-ryoku",
    "note": ""
+  },
+  {
+   "id": "lmx74zxswn0qh",
+   "createdAt": "2026-12-03T05:51:25.664Z",
+   "penId": "custom823",
+   "type": "use",
+   "date": "2026-12-03",
+   "ink": "Pilot Iroshizuku Tsuki-yo",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-03T05:51:18.014Z"
+ "updatedAt": "2026-12-03T05:51:25.664Z"
 }
