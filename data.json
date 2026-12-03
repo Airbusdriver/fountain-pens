@@ -30,7 +30,7 @@
    "cleanEvery": 30,
    "ink": "TAG Stationery Kyo-iro Fushimi Inari",
    "filledAt": "2026-11-17",
-   "lastUsed": "2026-12-01",
+   "lastUsed": "2026-12-03",
    "cleanedAt": ""
   },
   "kakuno": {
@@ -647,7 +647,16 @@
    "date": "2026-12-03",
    "ink": "Pilot Iroshizuku Momiji",
    "note": ""
+  },
+  {
+   "id": "lmx6zzj7mznja",
+   "createdAt": "2026-12-03T03:31:08.674Z",
+   "penId": "asvine-p36",
+   "type": "use",
+   "date": "2026-12-03",
+   "ink": "TAG Stationery Kyo-iro Fushimi Inari",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-03T03:30:48.444Z"
+ "updatedAt": "2026-12-03T03:31:08.674Z"
 }
