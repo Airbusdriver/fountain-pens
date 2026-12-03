@@ -7,7 +7,7 @@
    "useEvery": 7,
    "cleanEvery": 45,
    "ink": "Pilot Iroshizuku Tsuki-yo",
-   "filledAt": "2026-11-26",
+   "filledAt": "2026-12-03",
    "lastUsed": "2026-12-03",
    "cleanedAt": ""
   },
@@ -692,7 +692,16 @@
    "date": "2026-12-03",
    "ink": "Jinhao Black",
    "note": ""
+  },
+  {
+   "id": "lmx753ughm4yf",
+   "createdAt": "2026-12-03T05:54:27.953Z",
+   "penId": "custom823",
+   "type": "fill",
+   "date": "2026-12-03",
+   "ink": "Pilot Iroshizuku Tsuki-yo",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-03T05:51:35.553Z"
+ "updatedAt": "2026-12-03T05:54:27.953Z"
 }
