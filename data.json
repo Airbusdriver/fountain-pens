@@ -76,6 +76,17 @@
    "filledAt": "2026-11-14",
    "lastUsed": "2026-12-01",
    "cleanedAt": ""
+  },
+  "pen-mx6zfevnoyof": {
+   "name": "Parker duofold Big red CT",
+   "nib": "F",
+   "useEvery": 5,
+   "cleanEvery": 30,
+   "order": 8,
+   "ink": "",
+   "filledAt": "",
+   "lastUsed": "",
+   "cleanedAt": ""
   }
  },
  "inks": {
@@ -611,5 +622,5 @@
    "note": ""
   }
  ],
- "updatedAt": "2026-12-01T08:55:34.007Z"
+ "updatedAt": "2026-12-03T03:15:31.043Z"
 }
