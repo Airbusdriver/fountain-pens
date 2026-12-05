@@ -85,7 +85,7 @@
    "order": 8,
    "ink": "J. Herbin Poussière de Lune (#48)",
    "filledAt": "2026-12-03",
-   "lastUsed": "2026-12-03",
+   "lastUsed": "2026-12-05",
    "cleanedAt": ""
   }
  },
@@ -719,7 +719,16 @@
    "date": "2026-12-05",
    "ink": "Pilot Iroshizuku Shin-ryoku",
    "note": ""
+  },
+  {
+   "id": "lmxafxxqt85pf",
+   "createdAt": "2026-12-05T13:21:06.581Z",
+   "penId": "pen-mx6zfevnoyof",
+   "type": "use",
+   "date": "2026-12-05",
+   "ink": "J. Herbin Poussière de Lune (#48)",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-05T13:21:01.051Z"
+ "updatedAt": "2026-12-05T13:21:06.581Z"
 }
