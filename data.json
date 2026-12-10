@@ -52,7 +52,7 @@
    "cleanEvery": 30,
    "ink": "TAG Stationery Kyo-no-oto Urahairo",
    "filledAt": "2026-11-26",
-   "lastUsed": "2026-12-03",
+   "lastUsed": "2026-12-10",
    "cleanedAt": ""
   },
   "jinhao9016": {
@@ -764,7 +764,16 @@
    "date": "2026-12-10",
    "ink": "TAG Stationery Kyo-iro Fushimi Inari",
    "note": ""
+  },
+  {
+   "id": "lmxguebgmh0d0",
+   "createdAt": "2026-12-10T00:52:22.534Z",
+   "penId": "jinhao82",
+   "type": "use",
+   "date": "2026-12-10",
+   "ink": "TAG Stationery Kyo-no-oto Urahairo",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-10T00:52:20.581Z"
+ "updatedAt": "2026-12-10T00:52:22.534Z"
 }
