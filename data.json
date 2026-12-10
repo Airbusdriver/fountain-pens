@@ -85,7 +85,7 @@
    "order": 8,
    "ink": "J. Herbin Poussière de Lune (#48)",
    "filledAt": "2026-12-03",
-   "lastUsed": "2026-12-05",
+   "lastUsed": "2026-12-10",
    "cleanedAt": ""
   }
  },
@@ -791,7 +791,16 @@
    "date": "2026-12-10",
    "ink": "Jinhao Black",
    "note": ""
+  },
+  {
+   "id": "lmxguei6ircn1",
+   "createdAt": "2026-12-10T00:52:31.242Z",
+   "penId": "pen-mx6zfevnoyof",
+   "type": "use",
+   "date": "2026-12-10",
+   "ink": "J. Herbin Poussière de Lune (#48)",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-10T00:52:29.261Z"
+ "updatedAt": "2026-12-10T00:52:31.242Z"
 }
