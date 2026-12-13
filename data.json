@@ -8,7 +8,7 @@
    "cleanEvery": 45,
    "ink": "Pilot Iroshizuku Tsuki-yo",
    "filledAt": "2026-12-03",
-   "lastUsed": "2026-12-11",
+   "lastUsed": "2026-12-13",
    "cleanedAt": ""
   },
   "heritage912": {
@@ -827,7 +827,16 @@
    "date": "2026-12-11",
    "ink": "J. Herbin Poussière de Lune (#48)",
    "note": ""
+  },
+  {
+   "id": "lmxltzhahg81d",
+   "createdAt": "2026-12-13T12:39:41.129Z",
+   "penId": "custom823",
+   "type": "use",
+   "date": "2026-12-13",
+   "ink": "Pilot Iroshizuku Tsuki-yo",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-12T11:49:30.138Z"
+ "updatedAt": "2026-12-13T12:39:41.129Z"
 }
