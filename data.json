@@ -63,7 +63,7 @@
    "cleanEvery": 30,
    "ink": "Pilot Iroshizuku Momiji",
    "filledAt": "2026-11-26",
-   "lastUsed": "2026-12-14",
+   "lastUsed": "2026-12-19",
    "cleanedAt": ""
   },
   "pen-mwfuftmd": {
@@ -989,7 +989,16 @@
    "date": "2026-12-20",
    "ink": "TAG Stationery Kyo-no-oto Urahairo",
    "note": ""
+  },
+  {
+   "id": "lmxv8oye1v5jr",
+   "createdAt": "2026-12-20T02:41:19.897Z",
+   "penId": "jinhao9016",
+   "type": "use",
+   "date": "2026-12-19",
+   "ink": "Pilot Iroshizuku Momiji",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-20T02:41:14.659Z"
+ "updatedAt": "2026-12-20T02:41:19.897Z"
 }
