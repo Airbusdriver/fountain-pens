@@ -39,9 +39,9 @@
    "order": 4,
    "useEvery": 5,
    "cleanEvery": 30,
-   "ink": "",
-   "filledAt": "",
-   "lastUsed": "",
+   "ink": "Sailor Shikiori Tokiwamatsu",
+   "filledAt": "2026-12-21",
+   "lastUsed": "2026-12-21",
    "cleanedAt": ""
   },
   "jinhao82": {
@@ -1061,7 +1061,16 @@
    "date": "2026-12-21",
    "ink": "J. Herbin Poussière de Lune (#48)",
    "note": ""
+  },
+  {
+   "id": "lmxwk21i9967k",
+   "createdAt": "2026-12-21T00:47:12.417Z",
+   "penId": "kakuno",
+   "type": "fill",
+   "date": "2026-12-21",
+   "ink": "Sailor Shikiori Tokiwamatsu",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-21T00:37:40.905Z"
+ "updatedAt": "2026-12-21T00:47:12.417Z"
 }
