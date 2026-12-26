@@ -72,10 +72,10 @@
    "order": 7,
    "useEvery": 5,
    "cleanEvery": 30,
-   "ink": "Jinhao Black",
+   "ink": "",
    "filledAt": "2026-11-14",
    "lastUsed": "2026-12-23",
-   "cleanedAt": ""
+   "cleanedAt": "2026-12-27"
   },
   "pen-mx6zfevnoyof": {
    "name": "Parker duofold Big red CT",
@@ -1232,7 +1232,16 @@
    "date": "2026-12-26",
    "ink": "Pilot Iroshizuku Momiji",
    "note": ""
+  },
+  {
+   "id": "lmy52t90vpr1b",
+   "createdAt": "2026-12-26T23:54:24.367Z",
+   "penId": "pen-mwfuftmd",
+   "type": "clean",
+   "date": "2026-12-27",
+   "ink": "Jinhao Black",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-26T23:54:13.875Z"
+ "updatedAt": "2026-12-26T23:54:24.367Z"
 }
