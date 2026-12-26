@@ -19,7 +19,7 @@
    "cleanEvery": 45,
    "ink": "Pilot Iroshizuku Shin-ryoku",
    "filledAt": "2026-12-03",
-   "lastUsed": "2026-12-25",
+   "lastUsed": "2026-12-26",
    "cleanedAt": ""
   },
   "asvine-p36": {
@@ -1187,7 +1187,16 @@
    "date": "2026-12-26",
    "ink": "Pilot Iroshizuku Tsuki-yo",
    "note": ""
+  },
+  {
+   "id": "lmy52slddkfu2",
+   "createdAt": "2026-12-26T23:53:53.713Z",
+   "penId": "heritage912",
+   "type": "use",
+   "date": "2026-12-26",
+   "ink": "Pilot Iroshizuku Shin-ryoku",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-26T23:53:48.474Z"
+ "updatedAt": "2026-12-26T23:53:53.713Z"
 }
