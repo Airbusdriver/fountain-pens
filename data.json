@@ -41,7 +41,7 @@
    "cleanEvery": 30,
    "ink": "Sailor Shikiori Tokiwamatsu",
    "filledAt": "2026-12-21",
-   "lastUsed": "2026-12-26",
+   "lastUsed": "2026-12-30",
    "cleanedAt": ""
   },
   "jinhao82": {
@@ -1277,7 +1277,16 @@
    "date": "2026-12-30",
    "ink": "TAG Stationery Kyo-no-oto Urahairo",
    "note": ""
+  },
+  {
+   "id": "lmya6engcgvij",
+   "createdAt": "2026-12-30T13:33:52.572Z",
+   "penId": "kakuno",
+   "type": "use",
+   "date": "2026-12-30",
+   "ink": "Sailor Shikiori Tokiwamatsu",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-30T13:33:44.977Z"
+ "updatedAt": "2026-12-30T13:33:52.572Z"
 }
