@@ -1295,7 +1295,16 @@
    "date": "2026-12-30",
    "ink": "TAG Stationery Kyo-iro Fushimi Inari",
    "note": ""
+  },
+  {
+   "id": "lmya6er07i1c5",
+   "createdAt": "2026-12-30T13:33:57.175Z",
+   "penId": "kakuno",
+   "type": "use",
+   "date": "2026-12-30",
+   "ink": "Sailor Shikiori Tokiwamatsu",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-30T13:33:54.740Z"
+ "updatedAt": "2026-12-30T13:33:57.175Z"
 }
