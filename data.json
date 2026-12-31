@@ -1394,7 +1394,16 @@
    "date": "2026-12-31",
    "ink": "TAG Stationery Kyo-no-oto Urahairo",
    "note": ""
+  },
+  {
+   "id": "lmybkm7ucwviq",
+   "createdAt": "2026-12-31T12:59:26.388Z",
+   "penId": "kakuno",
+   "type": "use",
+   "date": "2026-12-31",
+   "ink": "Sailor Shikiori Tokiwamatsu",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-31T12:59:24.044Z"
+ "updatedAt": "2026-12-31T12:59:26.388Z"
 }
