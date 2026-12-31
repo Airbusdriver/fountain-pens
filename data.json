@@ -41,7 +41,7 @@
    "cleanEvery": 30,
    "ink": "Sailor Shikiori Tokiwamatsu",
    "filledAt": "2026-12-21",
-   "lastUsed": "2026-12-30",
+   "lastUsed": "2026-12-31",
    "cleanedAt": ""
   },
   "jinhao82": {
@@ -1376,7 +1376,16 @@
    "date": "2026-12-31",
    "ink": "TAG Stationery Kyo-iro Fushimi Inari",
    "note": ""
+  },
+  {
+   "id": "lmybkm4iter2p",
+   "createdAt": "2026-12-31T12:59:22.085Z",
+   "penId": "kakuno",
+   "type": "use",
+   "date": "2026-12-31",
+   "ink": "Sailor Shikiori Tokiwamatsu",
+   "note": ""
   }
  ],
- "updatedAt": "2026-12-31T12:59:20.373Z"
+ "updatedAt": "2026-12-31T12:59:22.085Z"
 }
